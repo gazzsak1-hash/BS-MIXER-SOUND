@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.bs.mixersound'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.bs.mixersound'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
